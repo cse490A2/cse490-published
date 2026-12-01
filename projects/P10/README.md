@@ -53,7 +53,7 @@ To change your idea after the review, check with the course staff first.
 On Canvas, 
 
 * submit a zip of your project (without your keys)  
-* File containing your prompt history  
+* File containing your prompt history. If you built with the course LiteLLM gateway, your prompts are recorded automatically and you have nothing to submit for this. If you used anything else, export the conversation from your tool (for example /export in Claude Code) or copy it into a text file.  
 * and a voice over screen recording (under three minutes) of your application in use.  
 * 1-2 page report containing  
   * why you built it  
@@ -76,8 +76,8 @@ Below are some examples:
 | **Generative AI** | 15 | Generative AI is part of your application's core design. The application's purpose is something other than writing code through a general chat. |
 | **Specialized interface** | 15 | Your recording shows at least one control or one result that is not a typed message or a text reply. |
 | **New functionality and a class concept** | 20 | Your report names one function you built for this project. Your design uses at least one concept from class: tool calling, skills, hooks, MCP, system prompts, multi-agent orchestration or decision models. |
-| **Runs and matches the proposal** | 20 | Your report lists the steps to start your application. Your recording shows the application working. The application is the one in your proposal, or a staff reply on the proposal approves the change. |
+| **Report submission** | 20 | Your report is one to two pages. It answers three questions: why you built it, what you learned, what surprised you. It lists the steps to start your application. |
 | **Measurement** | 10 | Your report gives one number measured while using your application, such as minutes taken, steps needed, or tasks finished out of ten. It gives the same measurement for the same task done without the application: by hand, or with a general chat interface. Example that passes: planning a week of meals took 4 minutes with the application and 15 minutes by hand. A result where the application does worse still passes. |
-| **Record of the build** | 15 | Your prompt history holds 30 or more turns written by you. Your recording is shorter than three minutes and has your voice. Your report is one to two pages and answers three questions: why you built it, what you learned, what surprised you. |
+| **Record of the build** | 15 | Your prompt history holds 30 or more turns written by you. Your recording is shorter than three minutes, has your voice, and shows your application working. |
 | **Total** | **100** |  |
 
